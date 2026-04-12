@@ -7,3 +7,7 @@ vim.opt.relativenumber = true		-- Shows relative line numbers for faster movemen
 vim.opt.scrolloff = 8 			-- Keeps 8 lines visible above/below cursor when scrolling
 -- Exit from :terminal with Esc button 
 vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]])
+-- show number on the left
+vim.opt.number = true
+-- show relative numbers 
+vim.opt.relativenumber = true
